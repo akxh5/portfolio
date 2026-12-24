@@ -80,8 +80,23 @@ export const involvements: Involvement[] = [
 
 export const projects: Project[] = [
   {
-    id: "syn8x",
+    id: "epic",
     index: "01",
+    title: "EPIC",
+    status: "Public Beta · v0.6.3",
+    description:
+      "A semantic security analyzer for smart contracts, built Soroban-first with Solana Anchor alongside. It models each entrypoint as a control-flow graph in SSA form and proves whether an authorization check guards every path to the state it protects, with a witness path for every bypass.",
+    tags: ["Security", "Soroban", "Solana", "Static Analysis"],
+    github: "https://github.com/epic-sec/epic",
+    live: {
+      url: "https://crates.io/crates/epic",
+      label: "Crates.io",
+    },
+    featured: true,
+  },
+  {
+    id: "syn8x",
+    index: "02",
     title: "syn8x",
     status: "Active Build",
     description:
@@ -92,11 +107,10 @@ export const projects: Project[] = [
       url: "https://syn8x.vercel.app",
       label: "Agency",
     },
-    featured: true,
   },
   {
     id: "oper8a",
-    index: "02",
+    index: "03",
     title: "Oper8a",
     status: "Finished · v0",
     description:
@@ -110,7 +124,7 @@ export const projects: Project[] = [
   },
   {
     id: "terraledger",
-    index: "03",
+    index: "04",
     title: "TerraLedger",
     status: "Currently Building",
     description:
@@ -124,7 +138,7 @@ export const projects: Project[] = [
   },
   {
   id: "akshansh-experience",
-  index: "04",
+  index: "05",
   title: "The Akshansh Experience",
   status: "Published",
   description:

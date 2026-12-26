@@ -2,6 +2,7 @@ import superteamLogo from "@/assets/Superteamin.jpg";
 import turbineLogo from "@/assets/Turbine.webp";
 import wormholeBlack from "@/assets/wormhole-black.webp";
 import stellarLogo from "@/assets/stellarLogo.png";
+import zcashLogo from "@/assets/zcashLogo.png";
 
 export type Involvement = {
   id: string;
@@ -11,8 +12,10 @@ export type Involvement = {
   role: string;
   description: string;
   tags: string[];
-  logo: string;
+  logo?: string;
   logoDark?: string;
+  /** Short text shown in the logo tile when no logo image is set. */
+  mark?: string;
   link?: string;
 };
 
@@ -76,6 +79,17 @@ export const involvements: Involvement[] = [
   tags: ["Stellar", "Ecosystem", "Community", "Education"],
   logo: stellarLogo,
 },
+  {
+    id: "zcash",
+    index: "05",
+    period: "Dec 2026 — Present",
+    title: "Ambassador — Zcash India Community Clubs",
+    role: "Ecosystem Growth",
+    description:
+      "Leading a local club under the Zcash India Community Clubs program, helping more people understand financial privacy and contribute to the Zcash ecosystem through sessions, meetups, and builder programs.",
+    tags: ["Zcash", "Privacy", "Community", "Education"],
+    logo: zcashLogo,
+  },
 ];
 
 export const projects: Project[] = [
